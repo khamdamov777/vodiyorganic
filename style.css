@@ -26,8 +26,8 @@
 .brand-mark{object-fit:contain;background:#fff8e8;padding:3px;border-radius:50%}
 .brand-footer .brand-mark{background:#fff8e8}
 .eggs-image{background-image:url('../assets/eggs-basket.jpg');background-position:center}
-.packaging-image{background-image:url('../assets/eggs-premium.png');background-position:center 42%}
-.process-image{background-image:url('../assets/egg-sorting.png');background-position:center}
+.packaging-image{background-image:url('assets/eggs-premium.png');background-position:center 42%}
+.process-image{background-image:url('assets/egg-sorting.png');background-position:center}
 .facility-gallery{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
 .facility-gallery figure{height:225px;border-radius:3px}
 .facility-gallery img{object-position:center}
